@@ -1,0 +1,22 @@
+SPICE NGO INDIA — COMPLETION NOTE
+Job ID: nrTcLrWbPS3SICsuXx69
+Assignment Ref: ds8ASLDJanckGEt749Ay0qLL0g72_nrTcLrWbPS3SICsuXx69
+
+Prepared:
+- Responsive React/Vite landing page with Header, Hero, Work, RegistrationForm and Footer components.
+- CSS Modules for component styles; no inline style objects or legacy JavaScript dependency.
+- Semantic sections, accessible labels, keyboard focus styling and mobile navigation.
+- Controlled registration form with client-side validation and handling for HTTP 201, 409, 422 and network failures.
+- Supplied brand assets and reference files retained in project-reference/.
+- Local API setup instructions and README documentation.
+
+Not yet independently verified:
+- npm install / npm run build in the user's environment.
+- Actual browser QA in Chrome, Firefox and Edge.
+- Actual Lighthouse score and screenshots.
+- GitHub push, public HTTPS deployment and Google Drive reviewer sharing.
+
+Important deployment limitation:
+The supplied API runs locally at port 8765. A static hosting deployment alone will not provide live registration. Configure a secure hosted API before accepting real submissions. The included email address is a reference-only address from the brief.
+
+QA_TEST_CASES.csv is marked NOT RUN where actual browser/API evidence has not yet been collected. Please do not change these to PASS without executing the tests.
